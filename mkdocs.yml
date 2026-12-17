@@ -1,0 +1,40 @@
+site_name: Buckeye Plumbing Reference Docs
+site_description: "Plain reference docs for Buckeye, AZ homeowners: shutoff and valve guides, a close-this-first tool, outdoor valves, travel checklist and a water loss calculator."
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: readthedocs
+  custom_dir: overrides
+  navigation_depth: 2
+  titles_only: true
+  sticky_navigation: true
+  collapse_navigation: false
+  locale: en
+
+nav:
+  - Home: index.md
+  - Shutoffs and Valves: shutoffs-and-valves-a-homeowners-reference.md
+  - Outdoor Valves: outdoor-shutoffs-hose-bibs-and-irrigation-valves-in-desert-yards.md
+  - Valve Tags and Map: valve-tags-and-a-house-shutoff-map-a-30-minute-project.md
+  - Summer Travel: leaving-for-the-summer-a-water-shutoff-checklist.md
+  - Water Loss Calculator: shutoff-delay-water-loss-calculator.md
+  - About: about.md
+  - Contact: contact.md
+  - Privacy and Disclaimer: privacy.md
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: false
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/site.js
+
+copyright: "&copy; 2026 Buckeye Plumbing Reference Docs. All rights reserved."
